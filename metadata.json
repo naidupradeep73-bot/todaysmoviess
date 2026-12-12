@@ -1,0 +1,6 @@
+{
+  "name": "todaysmovie",
+  "description": "All-in-one multi-OTT streaming cinema hub and installable app for movies, web series, anime, and live channels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
